@@ -4,9 +4,9 @@ Personal portfolio for data analytics, business intelligence and applied AI, wit
 [View the live portfolio](https://sbk250.github.io/).
 
 ## Content
-- Selected projects with repository links and concise case studies
+- Four selected projects with a live Tableau dashboard, actual dashboard screenshots, and evidence-first case studies
 - Professional experience, skills, education, language proficiency and certifications
-- Public resume, professional contact details and industry engagement
+- Public resume, professional contact details and a short German profile
 
 ## Implementation
 A lightweight, responsive static site using semantic HTML, CSS and progressive-enhancement JavaScript (portfolio.js). No build process or external JavaScript libraries are required.
@@ -22,7 +22,7 @@ Open http://localhost:8000. GitHub Pages serves the files from the main branch.
 
 ## Maintain
 - Update projects and contact details in index.html.
-- Update styles and breakpoints in portfolio.css.
+- Update styles and breakpoints in portfolio-v2.css.
 - Store public-safe documents and existing images under assets/.
 - Confirm external links and project claims against their source repositories before publishing.
 - Do not upload personal identifiers, private contact numbers, or confidential employer data.
