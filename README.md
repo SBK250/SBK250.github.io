@@ -4,7 +4,7 @@ Personal portfolio for data analytics, business intelligence and applied AI, wit
 [View the live portfolio](https://sbk250.github.io/).
 
 ## Content
-- Four selected projects with a live Tableau dashboard, actual dashboard screenshots, and evidence-first case studies
+- Four selected projects with a live Tableau dashboard, real Tableau screenshots, an interactive revenue cycle web dashboard and downloadable Power BI project source.
 - Professional experience, skills, education, language proficiency and certifications
 - Public resume, professional contact details and a short German profile
 
